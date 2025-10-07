@@ -1,0 +1,133 @@
+.footer {
+  background-color: #333333;
+  font-size: 14px;
+  color: whitesmoke;
+  margin-top: auto;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  padding: 24px 0 12px;
+  gap: 100px;
+}
+
+.language-selector {
+  position: relative;
+}
+
+.language-btn {
+  border: 1px solid whitesmoke;
+  background: transparent;
+  padding: 4px 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 10px;
+}
+
+.Language_text {
+  margin-left: -25px;
+}
+
+.arrow-icon {
+  transition: transform 0.3s ease;
+}
+
+.arrow-icon.rotate {
+  transform: rotate(180deg);
+}
+
+.language-dropdown {
+  background: #333333;
+  border-radius: 4px;
+  list-style: none;
+  padding: 5px 0;
+  margin: 0;
+  min-width: 120px;
+  z-index: 1000;
+  position: absolute;
+  top: 45px;
+  left: 0;
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.language-dropdown.open {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.language-dropdown li {
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.language-dropdown li:hover,
+.language-dropdown li.active {
+  background-image: linear-gradient(90deg, #d31e4b, #6b2369);
+}
+
+.logo-section img {
+  width: 104px;
+  height: auto;
+  margin-right: -30px;
+}
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.footer-link {
+  color: whitesmoke;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+.separator {
+  color: #888;
+}
+
+.copyright {
+  font-size: 12px;
+  margin-bottom: 0; /* remove extra gap */
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .footer-right {
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+  }
+}

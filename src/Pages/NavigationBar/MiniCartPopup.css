@@ -1,0 +1,234 @@
+.mini_cart_wrapper {
+  position: absolute;
+  top: 42px;
+  right: 0;
+  height: auto;
+  width: 461px;
+  background-image: linear-gradient(90deg, #d31e4b, #6b2369);
+  border-radius: 12px;
+  padding: 15px;
+  z-index: 1000;
+}
+.mini_cart_popup {
+  position: absolute;
+  top: 47px;
+  right: 0;
+  height: auto;
+  width: 461px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 15px;
+  z-index: 1000;
+}
+
+/* Header */
+.mini_header_section {
+  border-bottom: 1px solid #c5c4c4ff;
+}
+.mini_cart_header {
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-family: "Utopia, serif" !important;
+}
+.mini_cart_header span {
+  color: gray;
+  font-weight: 400;
+  font-family: "Utopia, serif" !important;
+}
+
+/* Empty Cart */
+.mini_empty_cart {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+}
+.mini_btn_continue {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: #ad3855;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+/* Cart Item */
+.mini_cart_item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 10px 0;
+  gap: 10px;
+  border-bottom: 1px solid #c5c4c4ff;
+  margin-bottom: 10px;
+}
+.mini_divider_left_section {
+  display: flex;
+  flex: 1;
+  gap: 10px;
+  align-items: flex-start;
+}
+.mini_item_image {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+.mini_item_info {
+  display: flex;
+  flex-direction: column;
+}
+.mini_item_brand {
+  font-size: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+
+  color: #d31e4b;
+  letter-spacing: 0.08em;
+}
+.mini_item_title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 2px;
+}
+.mini_item_price {
+  font-size: 13px;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* Right Section */
+.mini_divider_right_section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+/* Quantity Controls (Mini Cart with Main Cart Styling) */
+.mini_quantity_item_container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  font-family: inherit;
+  transform: scale(0.8);
+  transform-origin: left top;
+  margin-top: -10px;
+}
+
+.mini_quantity_label {
+  font-size: 13px;
+  font-weight: 400;
+  background-color: #fff;
+  color: #111827;
+  display: inline-block;
+  padding: 0 6px;
+  position: relative;
+  top: 15px;
+  left: 12px;
+}
+
+.mini_quantity_item_input {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #ee7220;
+  border-radius: 4px;
+  overflow: hidden;
+  padding: 3px 8px;
+  min-width: 100px;
+}
+
+.mini_quantity_item_input input {
+  width: 40px;
+  margin-left: 10px;
+  text-align: center;
+  border: none;
+  color: #ee7220; /* orange text */
+  outline: none;
+  font-size: 15px;
+  background-color: transparent;
+}
+
+.mini_quantity_item_btn {
+  cursor: pointer;
+  color: #d31e4b; /* pink icon */
+  transition: background 0.15s;
+}
+
+.mini_limited_text {
+  font-size: 12px;
+  color: #d35400; /* orange warning */
+  text-align: center;
+  margin-top: 2px;
+}
+
+/* Item Actions */
+.mini_item_actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mini_item_subtotal p {
+  font-weight: 600;
+  font-size: 14px;
+}
+.mini_remove_btn {
+  cursor: pointer;
+  color: #6b2369;
+  font-size: 22px;
+  transition: transform 0.2s, color 0.2s;
+}
+.mini_remove_btn:hover {
+  color: rgb(171, 84, 84);
+  transform: scale(1.1);
+}
+
+/* Order Summary */
+.mini_order_summary {
+  padding-top: 10px;
+}
+.mini_summary_row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  border-bottom: 1px solid #c5c4c4ff;
+  padding-bottom: 10px;
+}
+.mini_subtotal_text {
+  font-family: "Utopia, serif" !important;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* Checkout */
+.mini_checkout_btn_wrapper {
+  margin-top: 12px;
+}
+.mini_checkout_btn {
+  display: inline-block;
+  width: 100%;
+  padding: 10px;
+  background: #d31e4b;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.mini_checkout_btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+.mini_checkout_btn:hover:enabled {
+  background-image: linear-gradient(90deg, #d31e4b, #6b2369);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+}

@@ -1,0 +1,55 @@
+.Nav_Bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 40px 110px;
+  background-color: white;
+  height: 60px;
+  border-bottom: 1px solid #ddd;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Centered search bar */
+.search-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.search-input-container {
+  flex: 1;
+  max-width: 725px;
+  background-color: #f5f5f5;
+  border: 1px solid #3e2723;
+  border-radius: 9999px;
+  height: 38px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  color: #a0006d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0px 16px 0px 32px;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: #3e2723;
+  font-size: 15px;
+  border-radius: 9999px;
+}

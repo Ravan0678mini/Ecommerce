@@ -1,0 +1,58 @@
+/* Cart and menu icons */
+.search-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.cart-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  background: transparent;
+}
+
+/* Badge style */
+/* Badge style */
+.cart-badge {
+  position: absolute;
+  top: -10px;
+  right: -16px;
+  background-color: #c1b4ab; /* default color */
+  color: #fff;
+  border-radius: 50%;
+  min-width: 28px;
+  min-height: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 10px;
+  font-weight: bold;
+  line-height: 1;
+  transition: background-color 0.3s ease; /* smooth color change */
+}
+
+/* Active (count > 0) */
+.cart-badge.active {
+  background-color: #d31e4b; /* red highlight */
+}
+
+/* Badge pop animation */
+@keyframes badgePop {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.4);
+  }
+}
+
+.cart-badge.animate {
+  animation: badgePop 2s ease-in-out;
+}
+
+/* Menu button styles */
+.menu-button {
+  cursor: pointer;
+}

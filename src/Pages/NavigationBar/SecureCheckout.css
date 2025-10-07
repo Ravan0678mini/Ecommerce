@@ -1,0 +1,295 @@
+.Main_SecureChecout_Container {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 0px 0px 24px;
+  background-color: #f7f7f7;
+  display: flex;
+  flex-direction: column;
+}
+.Process_container {
+  height: 142px;
+  width: 1300px;
+  margin: 0px 114px;
+  padding: 48px 0px;
+}
+/* Progress Stepper Styles */
+.stepper-container {
+  margin: 0 auto;
+  padding: 0 1rem;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 1024px) {
+  .stepper-container {
+    width: 75%;
+  }
+}
+
+.stepper-wrapper {
+  width: 100%;
+  display: flex;
+  position: relative;
+}
+
+/* Progress Bar */
+.progress-bar-bg {
+  margin-top: 0.5rem;
+  width: 100%;
+  height: 0.25rem;
+  position: absolute;
+  background-color: #d1d5db;
+  border-radius: 9999px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-image: linear-gradient(90deg, #d31e4b, #6b2369);
+  border-radius: 9999px;
+  transition: width 0.5s ease-out;
+}
+
+/* Step Containers */
+.step-container {
+  width: 33.333333%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 10;
+}
+
+.step-1 {
+  transform: translateX(-50%);
+}
+
+.step-3 {
+  transform: translateX(50%);
+}
+
+/* Step Circles */
+.step-circle {
+  margin: 0 auto;
+  width: 1.25rem;
+  height: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: white;
+  border-radius: 9999px;
+  cursor: pointer;
+}
+
+.step-active {
+  background-color: #d31e4b;
+}
+
+.step-inactive {
+  background-color: #999999;
+}
+
+/* Step Titles */
+.step-title {
+  margin: 0 auto;
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.title-active {
+  font-size: 12px;
+  font-weight: bold;
+  color: #111827;
+}
+
+.title-active a {
+  color: #111827;
+  text-decoration: none;
+}
+
+.title-inactive {
+  color: #999999;
+  font-size: 12px;
+}
+
+.title-inactive a {
+  color: #999999;
+  text-decoration: none;
+}
+
+.step-title a:hover {
+  text-decoration: underline;
+}
+.Details_wrapper {
+  height: auto;
+  width: 1300px;
+  margin: 0px 114px;
+
+  display: flex;
+}
+.Enter_details_container {
+  width: 866.66px;
+  height: auto;
+}
+.checkout-container {
+  height: auto;
+  width: 866.6px;
+  margin: 0px 0px 20px;
+  padding: 32px 40px;
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  padding: 2rem;
+  border-radius: 8px;
+}
+.Header_securecheckout {
+  font-family: "Utopia", serif;
+  font-size: 30px;
+  font-weight: 550;
+}
+
+.form-input {
+  width: 523px;
+  padding: 8px 16px;
+  border: 1px solid #828282;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #111;
+}
+
+.form-input:focus {
+  border-color: rgb(115, 115, 229);
+  outline: none;
+}
+
+.input-error {
+  border-color: #dc2626;
+  color: #dc2626;
+}
+
+.error-text {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #dc2626;
+}
+
+.form-actions {
+  width: 523px;
+  margin: 20px 0px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.checkout_btn {
+  width: 200px;
+  height: 40px;
+  background-color: #d31e4b;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  padding: 1px 24px;
+  border: none;
+  border-radius: 25px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.checkout_btn:hover {
+  background-image: linear-gradient(90deg, #d31e4b, #6b2369);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+}
+
+.signin-text {
+  font-size: 12px;
+  color: #333;
+  margin-top: 10px;
+}
+
+.signin-link {
+  font-weight: bolder;
+  color: #6b2369;
+  margin-left: 4px;
+  text-decoration: none;
+}
+
+.signin-link:hover {
+  text-decoration: underline;
+}
+.Main_Order_summary_container {
+  height: 436px;
+  width: 436.71px;
+}
+.Ordersummary_wrapper {
+  margin: 56px 0px 0px;
+  padding: 48px 0px 0px 40px;
+  width: 100%;
+  height: auto;
+}
+.Order_summary_securecheckout {
+  height: auto;
+  width: 100%;
+  padding: 16px 20px 0px;
+  background-color: #dc2626;
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px 8px 0px 0px;
+  border-bottom: 1px solid #c5c4c4ff;
+}
+.securecheckout_Amount {
+  background-color: #fff;
+  padding: 16px 20px;
+  border-bottom: 1px solid #c5c4c4ff;
+}
+.securecheckout_EarnPoints {
+  background-color: #fff;
+  padding: 16px 20px;
+  border-radius: 0px 0px 8px 8px;
+}
+.summary_header {
+  font-size: 24px;
+  font-family: "Utopia, serif" !important;
+}
+.promo-box {
+  display: flex;
+  align-items: center;
+  width: 357.73px;
+  height: 43.6px;
+  margin: 16px 0px 0px;
+  padding: 12px;
+  border: 1px solid #1f2937;
+  border-radius: 6px;
+}
+
+.promo-input {
+  flex-grow: 1;
+  margin-right: 0.75rem;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  color: #4b5563;
+  border: none;
+  outline: none;
+}
+
+.promo-apply {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #6b2369;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.promo-apply:hover {
+  text-decoration: underline;
+}
